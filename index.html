@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Generator AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="intro-type">
+        <h1 id="typingText"></h1>
+    </div>
+
+    <section class="main-box">
+        <h2 class="title">Image Generator <span>AI</span></h2>
+
+        <textarea id="promptInput" placeholder="Enter your image prompt here..."></textarea>
+
+        <button id="generateBtn">⚡ Generate Image</button>
+
+        <div id="progressContainer">
+            <div id="progressBar"></div>
+        </div>
+
+        <div id="resultArea"></div>
+
+        <div class="downloadBox hidden">
+            <button id="downloadBtn">⬇️ Download Image</button>
+        </div>
+    </section>
+
+    <h2 class="history-title">Generated Images History</h2>
+    <div class="gallery" id="gallery"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

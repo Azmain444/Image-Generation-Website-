@@ -1,0 +1,158 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #05050a;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+.intro-type {
+    text-align: center;
+    color: #00eaff;
+    font-size: 26px;
+    margin-top: 30px;
+    font-family: "Orbitron", sans-serif;
+    text-shadow: 0px 0px 15px #00eaff;
+}
+
+.main-box {
+    width: 90%;
+    max-width: 700px;
+    background: rgba(0, 0, 30, 0.7);
+    backdrop-filter: blur(10px);
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid #00d0ff85;
+    box-shadow: 0 0 25px #00d0ff50;
+    animation: fadeIn 1.2s;
+}
+
+.title {
+    text-align: center;
+    font-size: 30px;
+    font-family: "Orbitron";
+}
+
+.title span {
+    color: #00eaff;
+    text-shadow: 0px 0px 18px #00eaff;
+}
+
+textarea {
+    width: 100%;
+    height: 110px;
+    background: #0b0f29;
+    border: 2px solid #00eaff80;
+    color: white;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 15px;
+    outline: none;
+    resize: none;
+    margin-top: 15px;
+}
+
+textarea:focus {
+    box-shadow: 0 0 15px #00eaff;
+}
+
+#generateBtn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: linear-gradient(90deg, #00eaff, #0066ff);
+    color: black;
+    border-radius: 15px;
+    border: none;
+    font-size: 18px;
+    font-family: "Orbitron";
+    cursor: pointer;
+    transition: 0.3s;
+    text-shadow: 0px 0px 10px white;
+}
+
+#generateBtn:hover {
+    box-shadow: 0 0 15px #00eaff;
+    transform: scale(1.05);
+}
+
+#progressContainer {
+    width: 100%;
+    height: 15px;
+    background: #111;
+    border-radius: 10px;
+    margin-top: 20px;
+    overflow: hidden;
+    display: none;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #00eaff, #0055ff);
+    animation: glow 1s infinite alternate;
+}
+
+@keyframes glow {
+    from { filter: drop-shadow(0 0 5px #00eaff); }
+    to { filter: drop-shadow(0 0 15px #00eaff); }
+}
+
+#resultArea img {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #00eaff70;
+}
+
+.downloadBox {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#downloadBtn {
+    padding: 12px 20px;
+    background: #00eaff;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 17px;
+    color: black;
+    font-family: "Orbitron";
+}
+
+.gallery {
+    width: 90%;
+    margin: auto;
+    margin-bottom: 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #00eaff50;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #00eaff;
+}
+
+.history-title {
+    text-align: center;
+    font-family: "Orbitron";
+    margin-top: 30px;
+    color: #00eaff;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
